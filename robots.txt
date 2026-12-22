@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bilalnerio.pages.dev/sitemap.xml
