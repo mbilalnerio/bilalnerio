@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammad Bilal — Web Developer &amp; Technical SEO</title>
+<meta name="description" content="Muhammad Bilal is a freelance web developer and technical SEO specialist with 4+ years in WordPress, PHP, Laravel, Nuxt and Next.js.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Muhammad Bilal — Web Developer &amp; Technical SEO">
+<meta property="og:description" content="Muhammad Bilal is a freelance web developer and technical SEO specialist with 4+ years in WordPress, PHP, Laravel, Nuxt and Next.js.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230E1110'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23FF6A3D'/%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Muhammad Bilal", "jobTitle": "Freelance Web Developer and Technical SEO Specialist", "description": "Muhammad Bilal is a freelance web developer and technical SEO specialist with 4+ years in WordPress, PHP, Laravel, Nuxt and Next.js.", "email": "mailto:mbilalnerio@gmail.com", "knowsAbout": ["WordPress", "PHP", "Laravel", "Yii2", "Nuxt", "Vue.js", "Next.js", "Python", "Technical SEO", "AWS"]}</script>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0E1110;--surface:#161B19;--raised:#1E2522;--line:#2B3431;--text:#F2F0EA;--muted:#A9B3AE;--accent:#FF6A3D;--ink:#160B06;--r:14px;--h:'Bricolage Grotesque',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--text);font:400 17px/1.6 'Instrument Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+section{padding:112px 0}
+h1,h2,h3{font-family:var(--h);line-height:1.08;letter-spacing:-.02em}
+h1{font-size:clamp(40px,5.4vw,68px)}h2{font-size:clamp(32px,4vw,48px)}h3{font-size:26px}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.muted{color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:8px;border:1px solid transparent;font:600 16px 'Instrument Sans',sans-serif;text-decoration:none;cursor:pointer;transition:transform .2s,background .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px)}
+.primary{background:var(--accent);color:var(--ink)}.primary:hover{background:#FF845E}
+.ghost{border-color:#56635E}.ghost:hover{border-color:var(--text)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.logo{font:700 21px var(--h);text-decoration:none}.logo b{color:var(--accent)}
+nav{display:flex;align-items:center;gap:30px}
+nav a:not(.btn){text-decoration:none;color:var(--muted);padding:10px 0}nav a:not(.btn):hover{color:var(--text)}
+#menu{display:none;background:none;border:1px solid var(--line);color:var(--text);border-radius:8px;width:46px;height:46px;cursor:pointer}
+
+.hero{padding-top:88px;padding-bottom:72px}
+.hgrid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:99px;padding:7px 14px;font-size:14px;margin-bottom:26px}
+.badge i{width:8px;height:8px;border-radius:50%;background:#5BD68A}
+.hero p.lead{font-size:20px;color:var(--muted);margin:24px 0 32px;max-width:33em}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.stack{position:relative;padding-bottom:22%}
+.stack .frame:last-child{position:absolute;right:0;bottom:0;width:80%;box-shadow:0 24px 60px rgba(0,0,0,.6)}
+.stack .frame:first-child{width:86%}
+.strip{border-block:1px solid var(--line)}
+.strip ul{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 28px;list-style:none;padding-block:22px;font:600 19px var(--h);color:var(--muted)}
+
+.frame{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--raised)}
+.chrome{display:flex;align-items:center;gap:6px;height:32px;padding:0 12px;border-bottom:1px solid var(--line);font-size:12px;color:var(--muted)}
+.chrome i{width:8px;height:8px;border-radius:50%;background:#48534F}
+.chrome span{margin-left:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.shot{width:100%;height:auto;aspect-ratio:2.2;object-fit:cover;object-position:top center;transition:transform .5s}
+.screen{overflow:hidden}
+.card:hover .shot{transform:scale(1.03)}
+figcaption{font-size:13px;color:var(--muted);margin-top:8px}
+
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:48px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:24px;display:flex;flex-direction:column;gap:16px;transition:border-color .25s,transform .25s}
+.card:hover{border-color:#5A6863;transform:translateY(-4px)}
+.cat{font-size:13px;font-weight:600;color:var(--accent);text-transform:uppercase;letter-spacing:.1em}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin-top:auto}
+.tags li{font-size:13px;border:1px solid var(--line);border-radius:6px;padding:4px 10px;color:var(--muted)}
+.feature{display:grid;grid-template-columns:1.45fr 1fr;gap:36px;align-items:center;margin-bottom:24px;padding:32px}
+.feature .info{display:flex;flex-direction:column;gap:16px}.feature h3{font-size:34px}
+.own{background:var(--raised);border-color:#70402F}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:24px}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.three h3{font-size:22px}
+.mock{min-height:190px;background:#F4F3EF;color:#1B201E;padding:16px;display:grid;gap:8px;align-content:start;font-size:12px}
+.mock .row{display:flex;justify-content:space-between;border:1px solid #CFD4D0;border-radius:6px;padding:8px 10px;background:#fff}
+.mock .pay{background:#1B201E;color:#fff;border-radius:6px;padding:9px;text-align:center;font-weight:600}
+
+.services{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.svc{background:var(--bg);padding:36px}
+.svc svg,.step svg{width:30px;height:30px;fill:none;stroke:var(--accent);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;margin-bottom:18px}
+.svc ul{list-style:none;margin-top:14px}
+.svc li{padding:9px 0;border-top:1px solid var(--line);color:var(--muted)}
+
+.how{background:var(--surface);border-block:1px solid var(--line)}
+.how blockquote{font:600 clamp(24px,2.8vw,36px)/1.35 var(--h);max-width:26em;margin:8px 0 56px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.step{border-top:2px solid var(--accent);padding-top:22px}.step h3{font-size:20px;margin-bottom:8px}
+
+.about{display:grid;grid-template-columns:1.1fr .9fr;gap:64px}
+.about p:not(.eyebrow){font-size:20px;margin-top:22px}
+dl div{display:grid;grid-template-columns:130px 1fr;gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+dt{color:var(--muted)}
+
+.contact{background:var(--accent);color:var(--ink)}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.contact .eyebrow{color:var(--ink)}
+.links{list-style:none;margin-top:32px}.links li{border-top:1px solid #8F3418;padding:14px 0;font-weight:600}
+form{background:var(--bg);color:var(--text);border-radius:var(--r);padding:32px;display:grid;gap:16px}
+label{display:grid;gap:6px;font-size:14px;color:var(--muted)}
+input,select,textarea{font:400 16px 'Instrument Sans',sans-serif;background:var(--surface);color:var(--text);border:1px solid #56635E;border-radius:8px;padding:12px;width:100%}
+#note{font-size:14px;color:var(--muted);min-height:1.2em}
+footer{padding:36px 0;border-top:1px solid var(--line);font-size:15px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.js .rv.in{opacity:1;transform:none}
+
+@media(max-width:980px){.hgrid,.feature,.about,.cgrid{grid-template-columns:1fr}.three,.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){
+section{padding:72px 0}.hero{padding-top:48px;padding-bottom:48px}
+#menu{display:block}
+nav{display:none;position:absolute;top:72px;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:4px;padding:16px 24px}
+nav.open{display:flex}
+.two,.three,.services,.steps{grid-template-columns:1fr}
+.feature{padding:20px}.feature h3{font-size:28px}.svc{padding:26px}form{padding:22px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.js .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap bar">
+<a class="logo" href="#top">Muhammad Bilal<b>.</b></a>
+<button id="menu" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+<nav id="nav"><a href="#work">Work</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a><a class="btn primary" href="#contact">Hire Me</a></nav>
+</div>
+</header>
+
+<main id="top">
+<div class="wrap hero">
+<div class="hgrid">
+<div>
+<div class="badge"><i></i>Available for new projects</div>
+<h1>Freelance Web Developer &amp; Technical SEO Specialist</h1>
+<p class="lead">I'm Muhammad Bilal. Web developer and technical SEO specialist with 4+ years in WordPress, PHP, Nuxt and Next.js. I build, fix and maintain websites that businesses rely on.</p>
+<div class="cta"><a class="btn primary" href="#work">View My Work</a><a class="btn ghost" href="#contact">Contact Me</a></div>
+</div>
+<div class="stack" aria-hidden="true">
+<div class="frame"><div class="chrome"><i></i><i></i><i></i><span>trieunails.com</span></div><img class="shot" src="assets/trieu.jpg" width="1100" height="489" decoding="async" alt=""></div>
+<div class="frame"><div class="chrome"><i></i><i></i><i></i><span>zuucart.com</span></div><img class="shot" src="assets/zuucart.jpg" width="1100" height="489" decoding="async" alt=""></div>
+</div>
+</div>
+</div>
+<div class="strip"><ul class="wrap" aria-label="Tech stack"><li>WordPress</li><li>PHP</li><li>Laravel</li><li>Nuxt</li><li>Next.js</li><li>Technical SEO</li></ul></div>
+
+<section id="work">
+<div class="wrap">
+<div class="head rv"><div><p class="eyebrow">Selected work</p><h2>Real projects, and what I did on each</h2></div></div>
+
+<article class="card feature own rv">
+<figure><div class="frame"><div class="chrome"><i></i><i></i><i></i><span>zuucart.com</span></div><div class="screen"><img class="shot" src="assets/zuucart.jpg" width="1100" height="489" decoding="async" loading="lazy" alt="Zuucart website showing the store dashboard and shopping app"></div></div></figure>
+<div class="info"><span class="cat">My own product</span><h3>Zuucart</h3><p>Branded mobile apps, dashboard and rider management for retail stores.</p><ul class="tags"><li>Mobile apps</li><li>Dashboard</li><li>Rider management</li></ul></div>
+</article>
+
+<article class="card feature rv">
+<figure><div class="frame"><div class="chrome"><i></i><i></i><i></i><span>trieunails.com</span></div><div class="screen"><img class="shot" src="assets/trieu.jpg" width="1100" height="489" decoding="async" loading="lazy" alt="Trieu Nails London home page"></div></div></figure>
+<div class="info"><span class="cat">Ongoing technical support</span><h3>Trieu Nails London</h3><p>About two years of technical support: migration, server management, design upgrades, plugin maintenance, WordPress development.</p><ul class="tags"><li>WordPress</li><li>Migration</li><li>Servers</li></ul></div>
+</article>
+
+<div class="two">
+<article class="card rv">
+<figure><div class="frame"><div class="chrome"><i></i><i></i><i></i><span>livegoodproducts.com</span></div><div class="screen"><img class="shot" src="assets/livegood.jpg" width="1100" height="520" decoding="async" loading="lazy" alt="Live Good Products current store"></div></div><figcaption>The current store, whose design the staging rebuild matches</figcaption></figure>
+<span class="cat">E-commerce rebuild</span><h3>Live Good Products</h3><p class="muted">Rebuilt their Shift4Shop store on a WordPress staging site, matching the existing design.</p><ul class="tags"><li>WordPress</li><li>Shift4Shop</li><li>E-commerce</li></ul>
+</article>
+<article class="card rv">
+<figure><div class="frame"><div class="chrome"><i></i><i></i><i></i><span>business.kangabooking.com</span></div><div class="screen"><img class="shot" src="assets/kanga.jpg" width="1100" height="485" decoding="async" loading="lazy" alt="Kanga Booking business page with dashboard preview"></div></div><figcaption>Public product page</figcaption></figure>
+<span class="cat">Web application</span><h3>Kanga Booking</h3><p class="muted">Staff and admin dashboard, and the APIs connecting it to the mobile app.</p><ul class="tags"><li>Dashboard</li><li>APIs</li><li>Mobile app backend</li></ul>
+</article>
+</div>
+
+<div class="three">
+<article class="card rv">
+<figure><div class="frame"><div class="chrome"><i></i><i></i><i></i><span>karlo-georgia.com</span></div><div class="mock" role="img" aria-label="Illustrative checkout mockup"><strong>Checkout</strong><div class="row"><span>Booking</span><span>Selected</span></div><div class="row"><span>Card details</span><span>&bull;&bull;&bull;&bull;</span></div><div class="row"><span>Payment gateway</span><span>Secure</span></div><div class="pay">Pay now</div></div></div><figcaption>Illustrative mockup</figcaption></figure>
+<span class="cat">Payments and support</span><h3>Karlo Georgia</h3><p class="muted">Payment gateway integration, theme improvements, ongoing support.</p><ul class="tags"><li>Payment gateway</li><li>Theme</li></ul>
+</article>
+<article class="card rv">
+<figure><div class="frame"><div class="chrome"><i></i><i></i><i></i><span>tamwash.ge</span></div><div class="screen"><img class="shot" src="assets/tamwash.jpg" width="1100" height="489" decoding="async" loading="lazy" alt="Tam-wash laundry home page"></div></div><figcaption>Live site</figcaption></figure>
+<span class="cat">Booking forms</span><h3>Tam-wash</h3><p class="muted">Rebuilt booking form logic with extra charges, improved order emails and images, added a language switcher.</p><ul class="tags"><li>Forms</li><li>Emails</li><li>Languages</li></ul>
+</article>
+<article class="card rv">
+<figure><div class="frame"><div class="chrome"><i></i><i></i><i></i><span>measureroomfurniture.com</span></div><div class="screen"><img class="shot" src="assets/measure.jpg" width="1100" height="415" decoding="async" loading="lazy" alt="Measure Room Furniture room planner"></div></div><figcaption>Live site</figcaption></figure>
+<span class="cat">Technical SEO</span><h3>Measure Room Furniture</h3><p class="muted">Search audits, hreflang and redirect fixes on a static Nuxt 3 site.</p><ul class="tags"><li>Nuxt 3</li><li>Hreflang</li><li>Redirects</li></ul>
+</article>
+</div>
+</div>
+</section>
+
+<section id="services" style="padding-top:0">
+<div class="wrap">
+<div class="head rv"><div><p class="eyebrow">Services</p><h2>What I can do for you</h2></div></div>
+<div class="services rv">
+<div class="svc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.4 11h10.2L20 7H6"/><circle cx="9" cy="19" r="1.3"/><circle cx="17" cy="19" r="1.3"/></svg><h3>WordPress and e-commerce</h3><ul><li>Custom development and WooCommerce</li><li>Migrations</li><li>Payment gateways and forms</li><li>Maintenance</li></ul></div>
+<div class="svc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg><h3>Web applications</h3><ul><li>PHP, Laravel and Yii2</li><li>Vue/Nuxt and Next.js</li><li>Python</li><li>APIs and admin dashboards</li></ul></div>
+<div class="svc"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21M8 12l2-2 2 2 3-3"/></svg><h3>Technical SEO</h3><ul><li>Audits</li><li>Core Web Vitals and schema</li><li>Hreflang and redirects</li><li>AI search readiness</li></ul></div>
+<div class="svc"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="1.5"/><rect x="3" y="13" width="18" height="7" rx="1.5"/><path d="M7 7.5h.01M7 16.5h.01"/></svg><h3>Infrastructure</h3><ul><li>AWS</li><li>Server management</li><li>DNS and hosting moves</li></ul></div>
+</div>
+</div>
+</section>
+
+<section class="how">
+<div class="wrap">
+<p class="eyebrow">How I work</p>
+<blockquote class="rv">I explain problems in plain language, test on mobile and desktop, and stay available after launch. You deal directly with the person doing the work.</blockquote>
+<div class="steps">
+<div class="step rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><h3>Plain language</h3><p class="muted">Problems explained so you can decide.</p></div>
+<div class="step rv"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="14" height="11" rx="1.5"/><rect x="15" y="9" width="7" height="12" rx="1.5"/><path d="M6 19h6"/></svg><h3>Mobile and desktop</h3><p class="muted">Changes tested on both.</p></div>
+<div class="step rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-3-6.2M20 4v5h-5"/></svg><h3>After launch</h3><p class="muted">I stay available.</p></div>
+<div class="step rv"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4.5 4.5-6 8-6s7 1.500 8 6"/></svg><h3>Direct dealing</h3><p class="muted">You talk to the person doing the work.</p></div>
+</div>
+</div>
+</section>
+
+<section id="about">
+<div class="wrap about">
+<div class="rv"><p class="eyebrow">About</p><h2>I look after what I build</h2><p>I'm Muhammad Bilal, a web developer with 4+ years of experience building, fixing and looking after websites and web applications. I hold a BS in Software Engineering, and I work across WordPress, custom PHP, modern JavaScript frameworks and technical SEO.</p></div>
+<dl class="rv">
+<div><dt>Experience</dt><dd>4+ years</dd></div>
+<div><dt>Education</dt><dd>BS in Software Engineering</dd></div>
+<div><dt>Back end</dt><dd>PHP, Laravel, Yii2, Python</dd></div>
+<div><dt>Front end</dt><dd>Vue/Nuxt, Next.js</dd></div>
+<div><dt>Platforms</dt><dd>WordPress, WooCommerce, AWS</dd></div>
+<div><dt>SEO</dt><dd>Technical SEO and AI search readiness</dd></div>
+</dl>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<div class="wrap cgrid">
+<div><p class="eyebrow">Contact</p><h2>Tell me about your website</h2>
+<ul class="links"><li>Email: <a href="mailto:mbilalnerio@gmail.com">mbilalnerio@gmail.com</a></li></ul></div>
+<form id="form">
+<label>Name<input name="name" required autocomplete="name"></label>
+<label>Email<input type="email" name="email" required autocomplete="email"></label>
+<label>Project type<select name="type"><option>WordPress and e-commerce</option><option>Web application</option><option>Technical SEO</option><option>Infrastructure</option></select></label>
+<label>Message<textarea name="message" rows="4" required></textarea></label>
+<button class="btn primary" type="submit">Open email to send</button>
+<p id="note" role="status"></p>
+</form>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>Muhammad Bilal</span><span>Freelance Web Developer &amp; Technical SEO Specialist</span></div></footer>
+
+<script>
+const nav=document.getElementById('nav'),menu=document.getElementById('menu');
+const setMenu=o=>{nav.classList.toggle('open',o);menu.setAttribute('aria-expanded',o)};
+menu.addEventListener('click',()=>setMenu(!nav.classList.contains('open')));
+nav.addEventListener('click',e=>{if(e.target.tagName==='A')setMenu(false)});
+document.getElementById('form').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);location.href='mailto:mbilalnerio@gmail.com?subject='+encodeURIComponent('Project enquiry: '+f.get('type'))+'&body='+encodeURIComponent(f.get('message')+'\n\n'+f.get('name')+'\n'+f.get('email'));document.getElementById('note').textContent='Your email app should open with the message filled in. If it does not, write to mbilalnerio@gmail.com.'});
+if('IntersectionObserver' in window){
+document.documentElement.classList.add('js');
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.08});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+}
+</script>
+</body>
+</html>
